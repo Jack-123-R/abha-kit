@@ -1,0 +1,24 @@
+{
+  "name": "abha-kit",
+  "version": "0.1.0",
+  "description": "Small TypeScript client for ABDM Milestone 1: ABHA creation via Aadhaar OTP and ABHA login/verification.",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "example:create": "node --env-file=.env dist/examples/create-abha.js",
+    "example:verify": "node --env-file=.env dist/examples/verify-abha.js"
+  },
+  "keywords": ["abdm", "abha", "ndhm", "healthid", "india", "healthcare", "ayushman-bharat"],
+  "author": "AasaanOp",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0"
+  }
+}
